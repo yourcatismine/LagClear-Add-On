@@ -1,0 +1,63 @@
+{
+	"format_version": 2,
+	"metadata": {
+		"authors": [
+			"hwph"
+		],
+		"generated_with": {
+			"bridge": [
+				"2.7.50"
+			],
+			"dash": [
+				"0.11.7"
+			]
+		}
+	},
+	"header": {
+		"name": "LagClear hwph!",
+		"description": "This Addon was created by hwph! Do not try to skid this or else you are a real skidder ",
+		"min_engine_version": [
+			1,
+			21,
+			90
+		],
+		"uuid": "06103255-6c1a-4921-83ff-71d6f9a3f9ec",
+		"version": [
+			1,
+			0,
+			0
+		]
+	},
+	"modules": [
+		{
+			"type": "data",
+			"uuid": "77fe86ab-2b13-4bee-ba44-ff1299132f27",
+			"version": [
+				1,
+				0,
+				0
+			]
+		},
+		{
+			"type": "script",
+			"language": "javascript",
+			"uuid": "00808a56-f498-498a-b84d-29c3792005cf",
+			"entry": "scripts/lagclear.js",
+			"version": [
+				1,
+				0,
+				0
+			]
+		}
+	],
+	"dependencies": [
+		{
+			"module_name": "@minecraft/server",
+			"version": "2.2.0-beta"
+		},
+		{
+			"module_name": "@minecraft/server-ui",
+			"version": "2.0.0"
+		}
+	]
+}
